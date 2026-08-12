@@ -1,0 +1,15 @@
+node_modules/
+.env
+.env.*
+!.env.example
+test-results/
+playwright-report/
+playwright/.cache/
+playwright/.auth/
+blob-report/
+*.zip
+*.log
+.vscode/
+.idea/
+.claude/
+.playwright-mcp/
